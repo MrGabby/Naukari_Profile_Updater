@@ -1,0 +1,9 @@
+2026/11/23-23:39:20.819 cedaed Reusing MANIFEST /Users/aman/Desktop/Naukari Jobs Apply  /naukri_v2/.browser-profile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/11/23-23:39:20.819 cedaed Recovering log #4
+2026/11/23-23:39:20.820 cedaed Reusing old log /Users/aman/Desktop/Naukari Jobs Apply  /naukri_v2/.browser-profile/Default/Local Storage/leveldb/000004.log 
+2026/11/23-23:41:21.403 cedaf2 Level-0 table #8: started
+2026/11/23-23:41:21.406 cedaf2 Level-0 table #8: 13152 bytes OK
+2026/11/23-23:41:21.409 cedaf2 Delete type=0 #4
+2026/11/23-23:56:21.408 cedaf2 Level-0 table #10: started
+2026/11/23-23:56:21.410 cedaf2 Level-0 table #10: 13285 bytes OK
+2026/11/23-23:56:21.411 cedaf2 Delete type=0 #7

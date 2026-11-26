@@ -1,0 +1,172 @@
+{
+  "job:211126503205": {
+    "time": "2026-11-23T03:18:00+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-clojure-developer-valuelabs-hyderabad-2-to-7-years-211126503205",
+      "title": "Clojure Developer",
+      "company": "Valuelabs",
+      "experience": "2 - 7 years",
+      "location": "Hyderabad",
+      "card_experience": "2-7 Yrs",
+      "tab": "Search",
+      "card_identity": "job:211126503205",
+      "number": 4,
+      "keyskills": "matched"
+    },
+    "external_url": "https://careers.valuelabs.com/career-listing?team=&city=",
+    "reason": "Company URL captured; no external form submitted"
+  },
+  "job:211126503245": {
+    "time": "2026-11-23T03:18:27+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-aws-fullstack-developer-architect-valuelabs-hyderabad-2-to-7-years-211126503245",
+      "title": "AWS Fullstack Developer & Architect",
+      "company": "Valuelabs",
+      "experience": "2 - 7 years",
+      "location": "Hyderabad",
+      "card_experience": "2-7 Yrs",
+      "tab": "Search",
+      "card_identity": "job:211126503245",
+      "number": 15,
+      "keyskills": "matched"
+    },
+    "external_url": "https://careers.valuelabs.com/career-listing?team=&city=",
+    "reason": "Company URL captured; no external form submitted"
+  },
+  "job:211126503224": {
+    "time": "2026-11-23T03:18:28+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-senior-java-developer-valuelabs-hyderabad-3-to-5-years-211126503224",
+      "title": "Senior Java Developer",
+      "company": "Valuelabs",
+      "experience": "3 - 5 years",
+      "location": "Hyderabad",
+      "card_experience": "3-5 Yrs",
+      "tab": "Search",
+      "card_identity": "job:211126503224",
+      "number": 16,
+      "keyskills": "matched"
+    },
+    "external_url": "https://careers.valuelabs.com/career-listing?team=&city=",
+    "reason": "Company URL captured; no external form submitted"
+  },
+  "job:211126503166": {
+    "time": "2026-11-23T03:18:30+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-backend-developer-valuelabs-hyderabad-2-to-5-years-211126503166",
+      "title": "Backend Developer",
+      "company": "Valuelabs",
+      "experience": "2 - 5 years",
+      "location": "Hyderabad",
+      "card_experience": "2-5 Yrs",
+      "tab": "Search",
+      "card_identity": "job:211126503166",
+      "number": 18,
+      "keyskills": "matched"
+    },
+    "external_url": "https://careers.valuelabs.com/career-listing?team=&city=",
+    "reason": "Company URL captured; no external form submitted"
+  },
+  "job:211126504242": {
+    "time": "2026-11-23T03:18:55+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-software-engineer-iii-java-springboot-aws-jp-morgan-and-chase-bengaluru-3-to-8-years-211126504242",
+      "title": "Software Engineer III Java Springboot AWS",
+      "company": "JPMorgan Chase Bank",
+      "experience": "3 - 8 years",
+      "location": "Bengaluru",
+      "card_experience": "3-8 Yrs",
+      "tab": "Search",
+      "card_identity": "job:211126504242",
+      "number": 26,
+      "keyskills": "matched"
+    },
+    "external_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800940",
+    "reason": "Company URL captured; no external form submitted"
+  },
+  "job:211126503194": {
+    "time": "2026-11-23T03:19:20+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-cypress-automation-engineer-sdet-valuelabs-hyderabad-2-to-7-years-211126503194",
+      "title": "Cypress Automation Engineer(SDET)",
+      "company": "Valuelabs",
+      "experience": "2 - 7 years",
+      "location": "Hyderabad",
+      "card_experience": "2-7 Yrs",
+      "tab": "Search",
+      "card_identity": "job:211126503194",
+      "number": 60,
+      "keyskills": "matched"
+    },
+    "external_url": "https://careers.valuelabs.com/career-listing?team=&city=",
+    "reason": "Company URL captured; no external form submitted"
+  },
+  "job:201126500128": {
+    "time": "2026-11-23T03:53:18+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-software-engineer-ai-barclays-shared-services-pune-0-to-5-years-201126500128",
+      "title": "Software Engineer - AI",
+      "company": "Barclays",
+      "experience": "0 - 5 years",
+      "location": "Pune",
+      "card_experience": "0-5 Yrs",
+      "tab": "Search",
+      "card_identity": "job:201126500128",
+      "number": 2,
+      "keyskills": "matched"
+    },
+    "external_url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103473668832",
+    "reason": "Company URL captured; no external form submitted"
+  },
+  "job:201126504304": {
+    "time": "2026-11-23T03:53:48+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-software-engineer-ii-sumologic-technologies-private-limited-noida-2-to-7-years-201126504304",
+      "title": "Software Engineer II",
+      "company": "Sumo Logic",
+      "experience": "2 - 7 years",
+      "location": "Noida",
+      "card_experience": "2-7 Yrs",
+      "tab": "Search",
+      "card_identity": "job:201126504304",
+      "number": 15,
+      "keyskills": "matched"
+    },
+    "external_url": "https://job-boards.greenhouse.io/sumologic/jobs/8402011",
+    "reason": "Company URL captured; no external form submitted"
+  },
+  "job:211126501525": {
+    "time": "2026-11-23T03:54:21+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-sr-salesforce-developer-growbiz-solutions-inc-chandigarh-3-to-6-years-211126501525",
+      "title": "Sr. Salesforce Developer",
+      "company": "Growbiz Solutions",
+      "experience": "3 - 6 years",
+      "location": "Chandigarh",
+      "card_experience": "3-6 Yrs",
+      "tab": "Search",
+      "card_identity": "job:211126501525",
+      "number": 34,
+      "keyskills": "matched"
+    },
+    "external_url": "https://growbizsolutions.com/careers/sr-salesforce-developer",
+    "reason": "Company URL captured; no external form submitted"
+  },
+  "job:211126503219": {
+    "time": "2026-11-23T23:53:13+05:30",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-java-developer-valuelabs-hyderabad-2-to-11-years-211126503219",
+      "title": "Java Developer",
+      "company": "Valuelabs",
+      "experience": "2 - 11 years",
+      "location": "Hyderabad",
+      "card_experience": "2-11 Yrs",
+      "tab": "Tab 3: Preferences (63)",
+      "card_identity": "job:211126503219",
+      "number": 133,
+      "keyskills": "matched"
+    },
+    "external_url": "https://careers.valuelabs.com/career-listing?team=&city=",
+    "reason": "Company URL captured; no external form submitted"
+  }
+}

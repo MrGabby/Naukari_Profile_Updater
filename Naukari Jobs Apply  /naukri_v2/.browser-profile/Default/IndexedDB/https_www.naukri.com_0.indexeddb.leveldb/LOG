@@ -1,0 +1,9 @@
+2026/11/27-01:27:27.389 935ff Reusing MANIFEST /Users/aman/Desktop/Naukari Jobs Apply  /naukri_v2/.browser-profile/Default/IndexedDB/https_www.naukri.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/27-01:27:27.389 935ff Recovering log #52
+2026/11/27-01:27:27.391 935ff Reusing old log /Users/aman/Desktop/Naukari Jobs Apply  /naukri_v2/.browser-profile/Default/IndexedDB/https_www.naukri.com_0.indexeddb.leveldb/000052.log 
+2026/11/27-01:27:27.954 935ff Compacting 1@1 + 1@2 files
+2026/11/27-01:27:27.958 935ff Generated table #55@1: 183 keys, 59828 bytes
+2026/11/27-01:27:27.958 935ff Compacted 1@1 + 1@2 files => 59828 bytes
+2026/11/27-01:27:27.959 935ff compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/27-01:27:27.959 935ff Delete type=2 #51
+2026/11/27-01:27:27.959 935ff Delete type=2 #53

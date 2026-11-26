@@ -1,0 +1,799 @@
+{
+  "legacy_imported": true,
+  "answers": {
+    "total experience": "3.25",
+    "total years of experience": "3.25",
+    "total exp": "3.25",
+    "overall experience": "3.25",
+    "total work experience": "3.25",
+    "relevant experience": "3 years",
+    "experience in java": "3 years",
+    "exp in java": "3 years",
+    "how many years of experience do you have in java ?": "3 years",
+    "How many years of hands-on Java development experience do you have?": "3 to 5 years",
+    "do you have at least 3 years of hands-on experience developing backend applications using java and spring boot?": "Yes",
+    "do you have 5+ years of experience in backend development?": "No",
+    "experience in spring boot": "3 years",
+    "exp in spring boot": "3 years",
+    "experience in spring mvc": "3 years",
+    "experience in java microservices": "3 years",
+    "experience in microservices": "3 years",
+    "how many years of experience do you have in microservices ?": "3 years",
+    "experience in rest api": "3 years",
+    "experience in sql": "3 years",
+    "experience in mysql": "3 years",
+    "experience in postgresql": "3 years",
+    "experience in mongodb": "3 years",
+    "experience in angular": "3 years",
+    "experience in react": "3 years",
+    "experience in nodejs": "3 years",
+    "experience in python": "3 years",
+    "experience in docker": "3 years",
+    "experience in kubernetes": "3 years",
+    "experience in aws": "3 years",
+    "experience in azure": "3 years",
+    "experience in git": "3 years",
+    "experience in jenkins": "3 years",
+    "how many years of experience in full stack development?": "3 years",
+    "do you have experience as full stack developer": "Yes",
+    "do you have experiences as a full stack developer": "Yes",
+    "experience as full stack developer": "Yes",
+    "do you have hands-on experience with node.js?": "Yes",
+    "have you worked extensively with rest apis and http/https protocols in production applications?": "Yes",
+    "do you have hands-on experience with at least one of the following databases: mysql, postgresql, or sqlite?": "Yes",
+    "how many years of experience do you have in golang ?": "3 years ",
+    "how many years of experience do you have in kotlin?": "3 years",
+    "how many years of experience do you have in scala?": "3 years",
+    "how many years of experience do you have in redis?": "3 years",
+    "how many years of experience do you have in elasticsearch?": "3 years",
+    "how many years of experience do you have in obdx?": "3 years",
+    "how many years of experience do you have in uiux?": "3 years",
+    "how many years of experience do you have in plsql?": "3 years",
+    "how many years of experience do you have in bacnet?": "3 years",
+    "how many years of experience do you have in niagara?": "3 years",
+    "how many years of experience do you have in oracle banking digital experience(obdx)?": "3 years",
+    "how many years of experience do you have in ui/ux?": "3 years",
+    "how many years of experience do you have in ui ux development ?": "3 years",
+    "how many years of experience do you have as ui ux developer ?": "3 years",
+    "how many years of experience do you have in AI Engineering / AI Automation?": "3 years",
+    "Do you have experience in Agentic AI": "YES",
+    "do you have experience in generative ai?": "YES",
+    "do you have experience in ai automation?": "YES",
+    "have you worked with llms?": "YES",
+    "have you worked with openai apis?": "YES",
+    "have you worked with rag applications?": "YES",
+    "did you work with langchain": "YES",
+    "langchain langgraph": "YES",
+    "work with langchain langgraph library": "YES",
+    "vector database": "YES",
+    "have you worked with vector databases?": "YES",
+    "have you developed ai agents?": "3 years",
+    "do you have experience in prompt engineering?": "3 years",
+    "do you have experience integrating ai into applications?": "3 years",
+    "how many years of experience do you have in java automation?": "3 years",
+    "what is your total experience in java automation?": "3 years",
+    "which automation tools/frameworks have you worked with?": "3 years",
+    "how many years of experience do you have in api testing?": "3 years",
+    "how many years of experience do you have in rest api testing?": "3 years",
+    "how many years of experience do you have in postman?": "3 years",
+    "how many years of experience do you have in rest api automation?": "3 years",
+    "how many years of experience do you have in rest assured?": "3 years",
+    "how many years have you written automation code in java, python, or javascript, and what % of your current role is coding?": "3 years, 70%",
+    "for how many years have you built or maintained automation frameworks, and can you briefly name the components you designed?": "Springboot",
+    "how many years of api and backend testing experience do you have, and what tools have you used hands-on?": "3 years, Postman, Rest Assured",
+    "for how long have you integrated automation into ci/cd pipelines, and which tools did you use?": "Jenkins, Azure, Github",
+    "how many years of sql-based data validation have you done, and what complexity of queries have you handled?": "Yes",
+    "have you worked in an agile/scrum development environment and participated in sprint planning, estimation, and delivery?": "Yes",
+    "do you have hands-on experience working with linux/unix environments (ubuntu, rocky linux, centos, etc.)?": "Yes",
+    "have you developed command-line (cli) tools, automation scripts, or utilities using java, bash/shell, or golang?": "Yes",
+    "do you have hands on experience in banking? (mandatory)": "Yes",
+    "How comfortable are you writing SQL queries?": "Yes",
+    "Which environments have you worked on? (Select all that apply)": [
+      "ALL"
+    ],
+    "What level of production support have you personally handled?": [
+      "L2",
+      "L3"
+    ],
+    "Which databases have you worked with? (Select all that apply)": [
+      "PostgresSQL",
+      "MySQL",
+      "MongoDB"
+    ],
+    "What best describes your REST API experience?": [
+      "Intermediate",
+      "Advanced",
+      "Expert"
+    ],
+    "which of the following frontend tech stack you have worked?": [
+      "React",
+      "Angular"
+    ],
+    "notice period": "30 days",
+    "what is your notice period?": "30 days",
+    "what is your official notice period?": "30 days",
+    "how many days notice period do you have?": "30",
+    "how soon can you join?": "30 days",
+    "when can you join": "30 days",
+    "availability to join": "30 days",
+    "Are you available to join immediately or within 30 days?": "Yes",
+    "are you immediate joiner": "Yes",
+    "immediate joiner": "Yes",
+    "are you currently serving notice period?": "Yes",
+    "serving notice period": "Yes",
+    "what is your last working day?": "30th Nov",
+    "notice period: please mention last working day if currently searving:": "30th Nov",
+    "current ctc": "912000",
+    "current salary": "912000",
+    "what is your current ctc?": "912000",
+    "what is your current salary?": "912000",
+    "current annual compensation": "912000",
+    "expected ctc": "1500000",
+    "expected salary": "1500000",
+    "what is your expected ctc?": "1500000",
+    "what is your expected salary?": "1500000",
+    "expected annual compensation": "1500000",
+    "are you open to salary negotiation?": "Yes",
+    "what is your expected hike?": "50-80%",
+    "current location": "Pune",
+    "current city": "Pune",
+    "where are you currently located?": "Pune",
+    "preferred location": [
+      "Pune",
+      "Mumbai"
+    ],
+    "location preference": [
+      "Pune",
+      "Mumbai"
+    ],
+    "are you willing to relocate?": "Yes",
+    "willing to relocate": "Yes",
+    "open to relocation": "Yes",
+    "are you comfortable relocating": "Yes",
+    "comfortable relocating": "Yes",
+    "are you willing to relocate to job location?": "Yes",
+    "are you currently living in or ready to relocate to pune ?": "Yes",
+    "are you currently residing in pune, maharashtra or willing to relocate to pune, maharashtra?": "Yes",
+    "Are you currently residing in Gurugram or willing to relocate to Gurugram?": "Yes",
+    "Please select the city you are currently residing or willing to relocate to": "Pune",
+    "are you comfortable working from the pune office (wakad)on a full-time work from office (mon-fri) basis?": "Yes",
+    "preferred work mode": "Hybrid/remote/on-site",
+    "work mode preference": "Hybrid/remote/on-site",
+    "are you comfortable working from office?": "Yes",
+    "are you comfortable with hybrid work?": "Yes",
+    "are you comfortable working remotely?": "Yes",
+    "are you comfortable with night shifts": "No",
+    "comfortable with night shifts": "No",
+    "are you willing to work in shifts": "No",
+    "willing to work in shifts": "No",
+    "are you comfortable with rotational shifts?": "No",
+    "are you willing to work on weekends?": "YES",
+    "current company": "Tata Consultancy Services",
+    "current organization": "Tata Consultancy Services",
+    "current employer": "Tata Consultancy Services",
+    "reason for job change": "Technical growth and better opportunities",
+    "why are you looking for a job change?": "Technical growth and better opportunities",
+    "why do you want to switch your company?": "Technical growth and better opportunities",
+    "why do you want to join our company?": "I am looking for opportunities to grow technically and contribute to impactful projects within your organization.",
+    "what are your career goals?": "To grow technically and contribute to scalable software development.",
+    "what are your strengths?": "Java backend development, problem-solving and full-stack application development.",
+    "highest qualification": "Bachelor's of Technology",
+    "education qualification": "Bachelor's of Technology",
+    "graduation year": "2023",
+    "year of graduation": "2023",
+    "are you a graduate?": "Yes",
+    "do you have a bachelor's degree?": "Yes",
+    "do you have a btech degree?": "Yes",
+    "date of birth and highest education:": "07-08-2001, Bachelor's of Technology",
+    "do you have laptop": "Yes",
+    "own laptop": "Yes",
+    "do you have two wheeler": "Yes",
+    "own two wheeler": "Yes",
+    "do you have valid passport": "Yes",
+    "valid passport": "Yes",
+    "proficient in speaking tamil": "No",
+    "proficient in tamil": "No",
+    "are you an ex-infosys employee ? if yes mention your infosys employee id if not write na": "NA",
+    "resume headline": "Java Full Stack Developer with 3 years of industry experience in building, deploying, and maintaining scalable web applications",
+    "key skills": "Java, Spring Boot, Angular, REST APIs, Microservices, SQL, Git",
+    "tell us about yourself": "I am a Java Full Stack Developer with over 3 years of experience in building and maintaining web applications. My experience includes Java, Spring Boot, REST APIs, microservices and frontend development.",
+    "why should we hire you": "I have hands-on experience in Java full-stack development, building REST APIs and maintaining applications. I can contribute to backend and frontend development while continuing to learn and grow.",
+    "candidate remarks": "Looking for opportunities to grow technically and contribute to impactful projects.",
+    "cover letter": "na",
+    "website": "www.linkedin.com/in/aman-pathan-a95743214",
+    "portfolio link": "www.linkedin.com/in/aman-pathan-a95743214",
+    "Hi Aman Pathan, thank you for showing interest. Kindly answer all the recruiter's questions to successfully apply for the job.": "",
+    "Are you currently residing in Pune or willing to relocate to Pune?": "Yes",
+    "Are you comfortable with the 5 days work from office in Indore": "Yes",
+    "Are you currently residing in Ahmedabad or willing to relocate to Ahmedabad?": "Yes",
+    "Do you have experience in Camunda 7 or Camunda 8?": "Yes",
+    "Are you currently residing in Mumbai (All Areas) or willing to relocate to Mumbai (All Areas)?": "Yes",
+    "Relevant years of experience": "3",
+    "Name as per Aadhaar": "Aman Pathan",
+    "We have a F2F drive in Mahpe thane office on Friday?": "Yes",
+    "In your daily practice, how much code is AI generated? (in percentage)": "30%",
+    "Please mention your PAN card number to check for duplicacy for registration?": "FSDPP3252B",
+    "How many years of experience do you have in Java/Java Script?": "3 years",
+    "How many years of experience do you have in Triple A Core?": "3",
+    "How many years of experience do you have in Tap Core?": "3",
+    "Are you comfortable working in rotational shift - 24/7? Including Night Shift?": "No",
+    "How many years in of experience in .net and C# ?": "3",
+    "Are you currently in BLR? Will you be able to attend F2F interview(Whitefield)?": "Yes",
+    "How many years of hands-on experience do you have with Python and SQL?": "3",
+    "Which cloud platforms have you used for data engineering?": "AWS, Azure",
+    "Are you comfortable completing the technical MCQ, executable coding assessment, and AI technical interview in person on 14th November 2026? -": "Yes",
+    "Are you willing to attend the mandatory in-person Phygital Matchday in Hyderabad on 14th Nov 2026, subject to qualifying in the online assessment? -": "Yes",
+    "How many years of experience do you have in GCP?": "3",
+    "This is a hybrid position that requires you to be in office a minimum 3 days per week. Can you meet this requirement?": "Yes",
+    "How many years of experience do you have in LLM Application?": "3 YRS",
+    "How many years of experience do you have in Pyspark?": "3",
+    "Are you currently residing in Delhi / NCR or willing to relocate to Delhi / NCR?": "Yes",
+    "How many years of experience do you have in Databricks?": "3",
+    "How many years of experience do you have in Release?": "3",
+    "How many years of experience do you have in Pyspark/Spark?": "3",
+    "How many years of experience do you have in Hive/Yarn?": "3",
+    "What is your official last working day(if serving notice)?": "30th Nov",
+    "Are you from a Product-Based Organisation?": "Yes",
+    "Highest Level of Education Obtained": "Bachelor's Degree",
+    "Are you willing to relocate to Bengaluru?": "Yes",
+    "Are you available for F2F interview in Bangalore and Navi Mumbai location?": "Yes",
+    "Do you have at least 3 years of relevant experience?": "Yes",
+    "In AI / GenAI, How many yrs of relevant experience do you have?": "3",
+    "How many years of experience do you have as Ai ML Engineer ?": "3",
+    "Are you currently residing in Gurugram, Haryana or willing to relocate to Gurugram, Haryana?": "Yes",
+    ". If offered a position at BOLD, what date would you be able to begin? *": "30th Nov",
+    "2. What is your high school %? *": "80%",
+    ". 3.What is your intermediate % *": "9.2",
+    ". Please specify your UG degree. * *": "B.Tech",
+    "5. 5. What year did you complete your UG degree? * *": "2023",
+    "In LLM (GPT/Claude/Gemini/Llama), How many yrs of relevant experience do you have?": "3 years",
+    "Are you currently residing in Bengaluru or willing to relocate to Bengaluru?": "Yes",
+    "Do you have PF for all of your employments?": "Yes",
+    "Which backend technology do you have experience in for API Development( Node.Js or Python)?": "Python",
+    "What is the experience in Python?": "3 Years",
+    "Mention your last working day if applicable": "30th Nov",
+    "Mention your current company name/Payroll company name": "Tata Consultancy Services",
+    "Will you come for face-to-face interview as 2nd round?": "Yes",
+    "Have you experienced in any of the front-end technology?": "Yes",
+    "How many years of experience do you have in Bedrock?": "3",
+    "Are you currently living in or ready to relocate to Bengaluru ?": "Yes",
+    "Are you available to take an DSA Interview round this Friday 16th Oct?": "Yes",
+    "How many years of experience do you have in API Development and Integration?": "3 years",
+    "How many years of experience do you have in Large Language Model?": "",
+    "How many years of experience do you have in AI Engineer?": "",
+    "How many years of experience do you have in Azure Functions?": "",
+    "What is your current employment status?": "",
+    "How many years of React Native experience do you have?": "",
+    "How many years of experience do you have in CAE ?": ">9 years",
+    "How many years of experience do you have as Software Engineer ?": "<3 years",
+    "Will you be available for F2F on 28-Nov-26": [
+      "No"
+    ],
+    "Are you available for a face-to-face discussion on Saturday, the 28th?": "",
+    "Are you currently residing in Chennai, Tamil Nadu or willing to relocate to Chennai, Tamil Nadu?": "",
+    "How many years of experience do you have in Rabbitmq?": "",
+    "Are you avaialbe for F2F (In person) Interview on 24th / 25th November ?": ""
+  },
+  "aliases": {},
+  "defaults": {
+    "text": "",
+    "number": "",
+    "radio": "",
+    "select": "",
+    "checkbox": ""
+  },
+  "unknown_choice_fallback": "stop",
+  "default_rules": [
+    {
+      "pattern": "(?:comfortable|willing|ready|open).*(?:work from office|work from the office|working from office|work in office|on.?site|onsite|wfo)",
+      "kind": "text",
+      "answer": "Yes"
+    },
+    {
+      "pattern": "(?:comfortable|willing|ready|open).*(?:work from office|work from the office|working from office|work in office|on.?site|onsite|wfo)",
+      "kind": "radio",
+      "answer": "Yes"
+    },
+    {
+      "pattern": "(?:currently residing|currently living|living in|residing in|willing to relocate|ready to relocate|open to relocate|comfortable relocating|relocate to)",
+      "kind": "radio",
+      "answer": "Yes"
+    },
+    {
+      "pattern": "(?:currently residing|currently living|living in|residing in|willing to relocate|ready to relocate|open to relocate|comfortable relocating|relocate to)",
+      "kind": "text",
+      "answer": "Yes"
+    },
+    {
+      "pattern": "\\b(?:experience|exp|years?)(?:\\b|\\s)",
+      "kind": "number",
+      "answer": "3 years"
+    },
+    {
+      "pattern": "\\b(?:experience|yrs|exp|years?)(?:\\b|\\s)",
+      "kind": "text",
+      "answer": "3 years"
+    },
+    {
+      "pattern": "\\b(?:total|overall)\\s+(?:years?\\s+of\\s+)?(?:work\\s+)?experience\\b",
+      "kind": "number",
+      "answer_key": "total experience"
+    },
+    {
+      "pattern": "\\b(?:total|overall|yrs)\\s+(?:years?\\s+of\\s+)?(?:work\\s+)?experience\\b",
+      "kind": "text",
+      "answer_key": "total experience"
+    },
+    {
+      "pattern": "\\bnotice period\\b",
+      "kind": "text",
+      "answer_key": "notice period"
+    },
+    {
+      "pattern": "\\bnotice period\\b",
+      "kind": "number",
+      "answer": "15 days"
+    },
+    {
+      "pattern": "\\bcurrent (?:location|city)\\b|where are you located|location|residing",
+      "kind": "text",
+      "answer_key": "current location"
+    },
+    {
+      "pattern": "\\bpreferred location\\b|\\blocation preference\\b",
+      "kind": "text",
+      "answer_key": "current location"
+    },
+    {
+      "pattern": "\\bhighest (?:qualification|education|Degree)\\b",
+      "kind": "text",
+      "answer_key": "highest qualification"
+    },
+    {
+      "pattern": "\\b(?:reason for job change|why.*(?:job change|switch.*company))\\b",
+      "kind": "text",
+      "answer_key": "reason for job change"
+    },
+    {
+      "pattern": "(.*)",
+      "kind": "text",
+      "answer": "Yes"
+    },
+    {
+      "pattern": "(.*)",
+      "kind": "radio",
+      "answer": "Yes"
+    }
+  ],
+  "pending": {
+    "Are you from a Product-Based Organisation?": {
+      "last_seen": "2026-11-06T14:37:04+05:30",
+      "job_url": "https://www.naukri.com/job-listings-software-development-engineer-2-oyo-gurugram-3-to-7-years-051126038273",
+      "kind": "radio",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "no configured default"
+    },
+    "Highest Level of Education Obtained": {
+      "last_seen": "2026-11-06T14:39:33+05:30",
+      "job_url": "https://www.naukri.com/job-listings-software-engineer-netapp-bengaluru-3-to-5-years-061126013515",
+      "kind": "radio",
+      "options": [
+        "Advanced Diploma",
+        "Diploma",
+        "Certificates",
+        "Bachelors Degree",
+        "Doctorate",
+        "MBA",
+        "Masters Degree",
+        "General Education",
+        "Associated Degree"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Bachelors Degree",
+      "answer_source": "Configured default does not match available choices: No unambiguous option for configured answer 'Yes' among ['Advanced Diploma', 'Diploma', 'Certificates', 'Bachelors Degree', 'Doctorate', 'MBA', 'Masters Degree', 'General Education', 'Associated Degree']"
+    },
+    "Are you willing to relocate to Bengaluru?": {
+      "last_seen": "2026-11-06T14:44:41+05:30",
+      "job_url": "https://www.naukri.com/job-listings-senior-devops-engineer-thyrocare-bengaluru-2-to-6-years-070926006942",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "Are you available for F2F interview in Bangalore and Navi Mumbai location?": {
+      "last_seen": "2026-11-06T14:44:49+05:30",
+      "job_url": "https://www.naukri.com/job-listings-senior-devops-engineer-thyrocare-bengaluru-2-to-6-years-070926006942",
+      "kind": "radio",
+      "options": [
+        "Bangalore",
+        "Navi Mumbai",
+        "No"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Navi Mumbai",
+      "answer_source": "Configured default does not match available choices: No unambiguous option for configured answer 'Yes' among ['Bangalore', 'Navi Mumbai', 'No']"
+    },
+    "Do you have at least 3 years of relevant experience?": {
+      "last_seen": "2026-11-06T14:47:44+05:30",
+      "job_url": "https://www.naukri.com/job-listings-ai-engineer-fintech-saas-neutrinoiq-mumbai-all-areas-3-to-6-years-051126038635",
+      "kind": "radio",
+      "options": [
+        "Yes, I have at least 3 years of relevant experience.",
+        "No, I have less than 3 years of relevant experience."
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes, I have at least 3 years of relevant experience.",
+      "answer_source": "Configured default does not match available choices: No unambiguous option for configured answer 'Yes' among ['Yes, I have at least 3 years of relevant experience.', 'No, I have less than 3 years of relevant experience.']"
+    },
+    "In AI / GenAI, How many yrs of relevant experience do you have?": {
+      "last_seen": "2026-11-06T14:48:34+05:30",
+      "job_url": "https://www.naukri.com/job-listings-genai-engineer-carnera-technologies-bengaluru-3-to-8-years-051126038149",
+      "kind": "radio",
+      "options": [
+        "0 to 3 yrs",
+        "3.1 yrs and above"
+      ],
+      "reason": "answer missing",
+      "default_answer": "3.1 yrs and above",
+      "answer_source": "Configured default does not match available choices: No unambiguous option for configured answer 'Yes' among ['0 to 3 yrs', '3.1 yrs and above']"
+    },
+    "How many years of experience do you have as Ai ML Engineer ?": {
+      "last_seen": "2026-11-06T14:51:17+05:30",
+      "job_url": "https://www.naukri.com/job-listings-ai-ml-engineer-celebal-technologies-bengaluru-3-to-7-years-051126022288",
+      "kind": "radio",
+      "options": [
+        "No experience",
+        "<3 years",
+        "3-4 years",
+        "4-5 years",
+        "5-6 years",
+        "6-7 years",
+        ">7 years"
+      ],
+      "reason": "answer missing",
+      "default_answer": "3-4 years",
+      "answer_source": "Configured default does not match available choices: No unambiguous option for configured answer 'Yes' among ['No experience', '<3 years', '3-4 years', '4-5 years', '5-6 years', '6-7 years', '>7 years']"
+    },
+    "Are you currently residing in Gurugram, Haryana or willing to relocate to Gurugram, Haryana?": {
+      "last_seen": "2026-11-06T18:11:37+05:30",
+      "job_url": "https://www.naukri.com/job-listings-software-development-engineer-2-oyo-gurugram-3-to-7-years-051126038273",
+      "kind": "radio",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    ". If offered a position at BOLD, what date would you be able to begin? *": {
+      "last_seen": "2026-11-06T18:12:29+05:30",
+      "job_url": "https://www.naukri.com/job-listings-sdet-engineer-bold-technology-systems-delhi-ncr-2-to-7-years-051126014902",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "2. What is your high school %? *": {
+      "last_seen": "2026-11-06T18:12:33+05:30",
+      "job_url": "https://www.naukri.com/job-listings-sdet-engineer-bold-technology-systems-delhi-ncr-2-to-7-years-051126014902",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    ". 3.What is your intermediate % *": {
+      "last_seen": "2026-11-06T18:12:36+05:30",
+      "job_url": "https://www.naukri.com/job-listings-sdet-engineer-bold-technology-systems-delhi-ncr-2-to-7-years-051126014902",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    ". Please specify your UG degree. * *": {
+      "last_seen": "2026-11-06T18:12:40+05:30",
+      "job_url": "https://www.naukri.com/job-listings-sdet-engineer-bold-technology-systems-delhi-ncr-2-to-7-years-051126014902",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "5. 5. What year did you complete your UG degree? * *": {
+      "last_seen": "2026-11-06T18:12:43+05:30",
+      "job_url": "https://www.naukri.com/job-listings-sdet-engineer-bold-technology-systems-delhi-ncr-2-to-7-years-051126014902",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing"
+    },
+    "In LLM (GPT/Claude/Gemini/Llama), How many yrs of relevant experience do you have?": {
+      "last_seen": "2026-11-06T18:17:11+05:30",
+      "job_url": "https://www.naukri.com/job-listings-genai-engineer-carnera-technologies-bengaluru-3-to-8-years-051126038149",
+      "kind": "radio",
+      "options": [
+        "0 to 3 yrs",
+        "3.1 yrs and above"
+      ],
+      "reason": "answer missing",
+      "default_answer": "3.1 yrs and above",
+      "answer_source": "Configured default does not match available choices: No unambiguous option for configured answer 'Yes' among ['0 to 3 yrs', '3.1 yrs and above']"
+    },
+    "Are you currently residing in Bengaluru or willing to relocate to Bengaluru?": {
+      "last_seen": "2026-11-06T18:19:50+05:30",
+      "job_url": "https://www.naukri.com/job-listings-angular-full-stack-developer-bounteous-bengaluru-3-to-5-years-051126010335",
+      "kind": "radio",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "Do you have PF for all of your employments?": {
+      "last_seen": "2026-11-06T18:19:54+05:30",
+      "job_url": "https://www.naukri.com/job-listings-angular-full-stack-developer-bounteous-bengaluru-3-to-5-years-051126010335",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "Which backend technology do you have experience in for API Development( Node.Js or Python)?": {
+      "last_seen": "2026-11-06T18:20:02+05:30",
+      "job_url": "https://www.naukri.com/job-listings-angular-full-stack-developer-bounteous-bengaluru-3-to-5-years-051126010335",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "Python"
+    },
+    "What is the experience in Python?": {
+      "last_seen": "2026-11-07T21:48:44+05:30",
+      "job_url": "https://www.naukri.com/job-listings-python-with-gen-ai-developer-broadridge-hyderabad-bengaluru-3-to-5-years-051126038593",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing"
+    },
+    "Mention your last working day if applicable": {
+      "last_seen": "2026-11-07T21:54:42+05:30",
+      "job_url": "https://www.naukri.com/job-listings-java-full-stack-developer-cgi-hyderabad-3-to-8-years-250926018356",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "Mention your current company name/Payroll company name": {
+      "last_seen": "2026-11-07T21:54:46+05:30",
+      "job_url": "https://www.naukri.com/job-listings-java-full-stack-developer-cgi-hyderabad-3-to-8-years-250926018356",
+      "kind": "text",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "Will you come for face-to-face interview as 2nd round?": {
+      "last_seen": "2026-11-07T21:54:51+05:30",
+      "job_url": "https://www.naukri.com/job-listings-java-full-stack-developer-cgi-hyderabad-3-to-8-years-250926018356",
+      "kind": "radio",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "Have you experienced in any of the front-end technology?": {
+      "last_seen": "2026-11-07T21:54:58+05:30",
+      "job_url": "https://www.naukri.com/job-listings-java-full-stack-developer-cgi-hyderabad-3-to-8-years-250926018356",
+      "kind": "checkbox",
+      "options": [
+        "Only Backend"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Only Backend",
+      "answer_source": "no configured default"
+    },
+    "How many years of experience do you have in Bedrock?": {
+      "last_seen": "2026-11-07T21:57:36+05:30",
+      "job_url": "https://www.naukri.com/job-listings-urgent-req-full-stack-engineer-python-react-aws-agentic-ai-ey-pune-gurugram-3-to-6-years-281026032013",
+      "kind": "number",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "3 years",
+      "answer_source": "configured default rule"
+    },
+    "Are you currently living in or ready to relocate to Bengaluru ?": {
+      "last_seen": "2026-11-07T21:58:53+05:30",
+      "job_url": "https://www.naukri.com/job-listings-sde-2-backend-cult-fit-bengaluru-2-to-4-years-141026016132",
+      "kind": "radio",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "Are you available to take an DSA Interview round this Friday 16th Oct?": {
+      "last_seen": "2026-11-07T21:58:59+05:30",
+      "job_url": "https://www.naukri.com/job-listings-sde-2-backend-cult-fit-bengaluru-2-to-4-years-141026016132",
+      "kind": "radio",
+      "options": [
+        "Yes",
+        "No",
+        "I'm available next week"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "How many years of experience do you have in API Development and Integration?": {
+      "last_seen": "2026-11-07T22:02:56+05:30",
+      "job_url": "https://www.naukri.com/job-listings-senior-engineer-api-development-and-integration-aws-service-nagarro-pune-gurugram-3-to-5-years-301026015622",
+      "kind": "number",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "3 years",
+      "answer_source": "configured default rule"
+    },
+    "How many years of experience do you have in Large Language Model?": {
+      "last_seen": "2026-11-07T23:20:05+05:30",
+      "job_url": "https://www.naukri.com/job-listings-ai-engineer-bcatalyst-mumbai-suburban-3-to-6-years-061126023995",
+      "kind": "number",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "3 years",
+      "answer_source": "configured default rule"
+    },
+    "How many years of experience do you have in AI Engineer?": {
+      "last_seen": "2026-11-07T23:20:57+05:30",
+      "job_url": "https://www.naukri.com/job-listings-ai-engineer-tecnoprism-ahmedabad-vadodara-3-to-6-years-071126006440",
+      "kind": "number",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "3 years",
+      "answer_source": "configured default rule"
+    },
+    "How many years of experience do you have in Azure Functions?": {
+      "last_seen": "2026-11-08T01:59:16+05:30",
+      "job_url": "https://www.naukri.com/job-listings-immediate-req-software-engineer-python-sql-azure-function-apps-ey-pune-bengaluru-delhi-ncr-3-to-5-years-281026031049",
+      "kind": "number",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "3 years",
+      "answer_source": "configured default rule"
+    },
+    "What is your current employment status?": {
+      "last_seen": "2026-11-08T02:08:52+05:30",
+      "job_url": "https://www.naukri.com/job-listings-full-stack-developer-tenacious-hr-solution-bengaluru-delhi-ncr-mumbai-all-areas-2-to-7-years-061126025732",
+      "kind": "radio",
+      "options": [
+        "Not currently employed",
+        "Currently employed and serving notice period",
+        "Currently employed",
+        "Other"
+      ],
+      "reason": "answer missing",
+      "default_answer": null,
+      "answer_source": "Configured default does not match available choices: No unambiguous option for configured answer 'Yes' among ['Not currently employed', 'Currently employed and serving notice period', 'Currently employed', 'Other']"
+    },
+    "How many years of React Native experience do you have?": {
+      "last_seen": "2026-11-08T02:25:19+05:30",
+      "job_url": "https://www.naukri.com/job-listings-software-engineer-react-native-walgreens-chennai-2-to-4-years-051126031487",
+      "kind": "radio",
+      "options": [
+        "Less than 1 year",
+        "1-2 years",
+        "2-4 years",
+        "4+ years"
+      ],
+      "reason": "answer missing",
+      "default_answer": null,
+      "answer_source": "Configured default does not match available choices: No unambiguous option for configured answer 'Yes' among ['Less than 1 year', '1-2 years', '2-4 years', '4+ years']"
+    },
+    "How many years of experience do you have in CAE ?": {
+      "last_seen": "2026-11-23T23:45:18+05:30",
+      "job_url": "https://www.naukri.com/job-listings-software-engineer-pratiti-technologies-pune-3-to-9-years-211126008720",
+      "kind": "radio",
+      "options": [
+        "No experience",
+        "<3 years",
+        "3-5 years",
+        "5-7 years",
+        "7-9 years",
+        ">9 years"
+      ],
+      "reason": "answer missing",
+      "default_answer": ">9 years",
+      "answer_source": "ollama-agent"
+    },
+    "How many years of experience do you have as Software Engineer ?": {
+      "last_seen": "2026-11-23T23:45:31+05:30",
+      "job_url": "https://www.naukri.com/job-listings-software-engineer-pratiti-technologies-pune-3-to-9-years-211126008720",
+      "kind": "radio",
+      "options": [
+        "No experience",
+        "<3 years",
+        "3-5 years",
+        "5-7 years",
+        "7-9 years",
+        ">9 years"
+      ],
+      "reason": "answer missing",
+      "default_answer": "<3 years",
+      "answer_source": "ollama-agent"
+    },
+    "Will you be available for F2F on 28-Nov-26": {
+      "last_seen": "2026-11-23T23:46:31+05:30",
+      "job_url": "https://www.naukri.com/job-listings-java-full-stack-developer-intellics-global-services-bengaluru-3-to-8-years-100926026438",
+      "kind": "checkbox",
+      "options": [
+        "No"
+      ],
+      "reason": "answer missing",
+      "default_answer": [
+        "No"
+      ],
+      "answer_source": "ollama-agent"
+    },
+    "Are you available for a face-to-face discussion on Saturday, the 28th?": {
+      "last_seen": "2026-11-23T23:53:58+05:30",
+      "job_url": "https://www.naukri.com/job-listings-java-developer-apexon-bengaluru-3-to-6-years-231126012004",
+      "kind": "radio",
+      "options": [
+        "Yes",
+        "No",
+        "Skip this question"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "Are you currently residing in Chennai, Tamil Nadu or willing to relocate to Chennai, Tamil Nadu?": {
+      "last_seen": "2026-11-23T23:56:58+05:30",
+      "job_url": "https://www.naukri.com/job-listings-full-stack-developer-ai-enabled-applications-santan-intellect-chennai-3-to-6-years-211126017677",
+      "kind": "radio",
+      "options": [
+        "Yes",
+        "No",
+        "Skip this question"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    },
+    "How many years of experience do you have in Rabbitmq?": {
+      "last_seen": "2026-11-23T23:57:58+05:30",
+      "job_url": "https://www.naukri.com/job-listings-we-re-hiring-senior-developer-telecom-mandatory-immediate-joiner-excelacom-technologies-chennai-3-to-8-years-181126028457",
+      "kind": "number",
+      "options": [],
+      "reason": "answer missing",
+      "default_answer": "3 years",
+      "answer_source": "configured default rule"
+    },
+    "Are you avaialbe for F2F (In person) Interview on 24th / 25th November ?": {
+      "last_seen": "2026-11-27T01:28:04+05:30",
+      "job_url": "https://www.naukri.com/job-listings-opentext-is-hirning-software-developers-bangalore-opentext-bengaluru-3-to-8-years-231126005256",
+      "kind": "radio",
+      "options": [
+        "Yes",
+        "No",
+        "Skip this question"
+      ],
+      "reason": "answer missing",
+      "default_answer": "Yes",
+      "answer_source": "configured default rule"
+    }
+  }
+}

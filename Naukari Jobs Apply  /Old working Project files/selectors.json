@@ -1,0 +1,192 @@
+{
+  "cards": [
+    ".srp-jobtuple-wrapper",
+    "article.jobTuple",
+    ".recommended-job-card",
+    ".cust-job-tuple"
+ 
+    ],
+  "job_link": [
+    "a[href*='/job-listings-']",
+    "a[href*='/jd/']",
+    "a[href*='jobId=']"
+ 
+    ],
+  "card_title": [
+    "p.title",
+    "a.title",
+    "h2 a",
+    "[class*='job-title']"
+ 
+    ],
+  "card_company": [
+    ".comp-name",
+    "a.subTitle",
+    ".companyWrapper",
+    "[class*='company-name']"
+ 
+    ],
+  "card_experience": [
+    ".expwdth",
+    ".experience",
+    "[class*='experience']"
+ 
+    ],
+  "card_location": [
+    ".locWdth",
+    ".location",
+    "[class*='location']"
+ 
+    ],
+  "description": [
+    "[class*='JDC__dang-inner-html']",
+    "#jobDescription",
+    ".job-desc-container .dang-inner-html",
+    "[itemprop='description']"
+ 
+    ],
+  "detail_title": [
+    "h1"
+ 
+    ],
+  "detail_company": [
+    "[class*='jd-header-comp-name'] a:first-child",
+    ".jd-header-comp-name a:first-child"
+ 
+    ],
+  "detail_experience": [
+    "[class*='jhc__exp__']",
+    ".exp"
+ 
+    ],
+  "detail_location": [
+    "[class*='jhc__location']",
+    ".loc"
+ 
+    ],
+  "detail_header": [
+    "[class*='job-header-container']",
+    "[class*='jhc__top__']",
+    ".jd-header"
+ 
+    ],
+  "keyskills_rows": [
+    "[class*='MS__details']",
+    ".match-score-row"
+ 
+    ],
+  "tabs": [
+    "[role='tablist'] [role='tab']",
+    ".tab-wrapper",
+    ".tabs-container .tab",
+    ".tabs .tab"
+ 
+    ],
+  "pagination": [
+    "nav[aria-label*='pagination' i]",
+    "[class*='pagination' i]"
+ 
+    ],
+  "next": [
+    "a:has-text('Next')",
+    "button:has-text('Next')",
+    "[aria-label='Next page']"
+ 
+    ],
+  "load_more": [
+    "button:has-text('Load more')",
+    "button:has-text('Show more jobs')"
+ 
+    ],
+  "empty": [
+    "[class*='no-results']",
+    "[class*='noResults']",
+    "[class*='no-jobs']",
+    "[class*='noJobs']"
+ 
+    ],
+  "hide": [
+    "button:text-is('Hide')",
+    "a:text-is('Hide')",
+    "span.saveSpn:text-is('Hide')"
+ 
+    ],
+  "hide_feedback_link": [
+    "a:text-is('Tell Us Why')",
+    "a:text-is('Tell us why')"
+ 
+    ],
+  "hide_feedback_text": [
+    "textarea.other-text-area"
+ 
+    ],
+  "hide_feedback_submit": [
+    "button.submit-feedback"
+ 
+    ],
+  "unchecked_icon": [
+    "i.naukicon-ot-checkbox"
+ 
+    ],
+  "checked_icon": [
+    "i.naukicon-ot-Checked",
+    "i.naukicon-checked",
+    "i.naukicon-checkbox",
+    "i.naukicon-checkbox-checked",
+    "i.naukicon-ot-checkbox-checked"
+ 
+    ],
+  "batch_apply": [
+    "button.multi-apply-button"
+ 
+    ],
+  "application_root": [
+    "div._chatBotContainer",
+    "div.chatbot_Drawer",
+    "[role='dialog']",
+    ".modal-content"
+ 
+    ],
+  "chat_question": [
+    "li.botItem.chatbot_ListItem div.botMsg.msg",
+    ".chatbot_MessageContainer .botMsg"
+ 
+    ],
+  "question_group": [
+    "fieldset",
+    "[role='group']",
+    ".question-container",
+    ".form-group"
+ 
+    ],
+  "question_label": [
+    "legend",
+    ".question",
+    ".question-label",
+    "label:not([for])"
+ 
+    ],
+  "chat_send": [
+    ".sendMsg",
+    "button:text-is('Save')",
+    "button:text-is('Next')",
+    ".chatbot_Drawer .sendMsgbtn_container > .send"
+ 
+    ],
+  "form_submit": [
+    "button:text-is('Submit')",
+    "button:text-is('Submit Application')",
+    "button:text-is('Apply')",
+    "button:text-is('Continue')",
+    "button:text-is('Next')",
+    "button:text-is('Save')",
+    "button:text-is('Done')"
+ 
+    ],
+  "application_error": [
+    "[role='alert']",
+    ".error-message",
+    ".validation-error"
+ 
+    ]
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- Unique label for this service -->
+    <key>Label</key>
+    <string>com.aman.naukriupdater</string>
+
+    <!-- Command to run: venv python + script path -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/aman/Desktop/Naukari Profile Update/venv/bin/python</string>
+        <string>/Users/aman/Desktop/Naukari Profile Update/naukri_updater.py</string>
+    </array>
+
+    <!-- Redirect stdout/stderr to log files -->
+    <key>StandardOutPath</key>
+    <string>/Users/aman/Desktop/Naukari Profile Update/logs/naukri_updater.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/aman/Desktop/Naukari Profile Update/logs/naukri_updater_err.log</string>
+
+    <!-- Restart automatically if it crashes -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- Load and start immediately -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Working directory -->
+    <key>WorkingDirectory</key>
+    <string>/Users/aman/Desktop/Naukari Profile Update</string>
+
+    <!-- Environment variables for the process -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>HOME</key>
+        <string>/Users/aman</string>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <!-- Prevent macOS from throttling rapid restarts -->
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+
+</dict>
+</plist>

@@ -1,0 +1,291 @@
+{
+  "job:271026015912": {
+    "time": "2026-11-10T15:09:43+05:30",
+    "status": "unverified",
+    "reason": "Application clicked but success unconfirmed",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-fullstack-developer-girikon-solutions-noida-3-to-6-years-271026015912",
+      "title": "Fullstack Developer",
+      "company": "Girikon Solutions",
+      "experience": "3 - 6 years",
+      "location": "Noida( Sector 65 )",
+      "card_experience": "3-6 Yrs",
+      "tab": "Tab 1: Handpicked for you (55)",
+      "card_identity": "job:271026015912",
+      "number": 35,
+      "keyskills": "matched"
+    }
+  },
+  "job:031126913623": {
+    "time": "2026-11-10T15:41:48+05:30",
+    "status": "unverified",
+    "reason": "Application clicked but success unconfirmed",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-automation-test-engineer-osi-digital-private-limited-hyderabad-3-to-5-years-031126913623",
+      "title": "Automation Test Engineer",
+      "company": "OSI Digital",
+      "experience": "3 - 5 years",
+      "location": "Hyderabad",
+      "card_experience": "3-5 Yrs",
+      "tab": "Tab 1: Handpicked for you (38)",
+      "card_identity": "job:031126913623",
+      "number": 33,
+      "keyskills": "matched"
+    }
+  },
+  "job:211126015382": {
+    "time": "2026-11-23T03:18:21+05:30",
+    "status": "unverified",
+    "reason": "Application clicked but success unconfirmed",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-fullstack-developer-frontend-developer-prozo-distribution-panchkula-gurugram-3-to-8-years-211126015382",
+      "title": "Fullstack Developer (frontend developer)",
+      "company": "Prozo Distribution",
+      "experience": "3 - 8 years",
+      "location": "Panchkula, Gurugram",
+      "card_experience": "3-8 Yrs",
+      "tab": "Search",
+      "card_identity": "job:211126015382",
+      "number": 11,
+      "keyskills": "matched"
+    }
+  },
+  "job:221126003418": {
+    "time": "2026-11-23T03:18:47+05:30",
+    "status": "unverified",
+    "reason": "Application clicked but success unconfirmed",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-back-end-developer-invok-hr-gurugram-3-to-6-years-221126003418",
+      "title": "Back End Developer",
+      "company": "Invokhr",
+      "experience": "3 - 6 years",
+      "location": "Gurugram",
+      "card_experience": "3-6 Yrs",
+      "tab": "Search",
+      "card_identity": "job:221126003418",
+      "number": 20,
+      "keyskills": "matched"
+    }
+  },
+  "job:211126012239": {
+    "time": "2026-11-23T03:19:40+05:30",
+    "status": "unverified",
+    "reason": "Application clicked but success unconfirmed",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-associate-sr-associate-genai-platform-engineer-himalaya-india-bangalore-rural-2-to-7-years-211126012239",
+      "title": "Associate/ Sr. Associate - GenAI Platform Engineer",
+      "company": "Himalaya",
+      "experience": "2 - 7 years",
+      "location": "Bangalore Rural",
+      "card_experience": "2-7 Yrs",
+      "tab": "Search",
+      "card_identity": "job:211126012239",
+      "number": 64,
+      "keyskills": "matched"
+    }
+  },
+  "job:271026914982": {
+    "time": "2026-11-23T03:53:42+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-lead-software-engineer-windows-python-26000bt2-cgi-information-systems-and-management-consultants-bengaluru-2-to-7-years-271026914982",
+      "title": "Lead Software Engineer Windows + Python (26000BT2)",
+      "company": "CGI",
+      "experience": "2 - 7 years",
+      "location": "Bengaluru",
+      "card_experience": "2-7 Yrs",
+      "tab": "Search",
+      "card_identity": "job:271026914982",
+      "number": 8,
+      "keyskills": "matched"
+    }
+  },
+  "job:261026921871": {
+    "time": "2026-11-23T03:54:11+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-engineer-ii-software-net-ai-fis-global-business-solutions-india-pvt-ltd-bengaluru-2-to-4-years-261026921871",
+      "title": "Engineer II, Software(.net, AI)",
+      "company": "FIS",
+      "experience": "2 - 4 years",
+      "location": "Bengaluru",
+      "card_experience": "2-4 Yrs",
+      "tab": "Search",
+      "card_identity": "job:261026921871",
+      "number": 20,
+      "keyskills": "matched"
+    }
+  },
+  "job:271026916602": {
+    "time": "2026-11-23T03:54:48+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-open-source-software-engineer-s-p-capital-iq-india-pvt-ltd-hyderabad-3-to-8-years-271026916602",
+      "title": "Open-Source Software Engineer",
+      "company": "S&P Global Market Intelligence",
+      "experience": "3 - 8 years",
+      "location": "Hyderabad",
+      "card_experience": "3-8 Yrs",
+      "tab": "Search",
+      "card_identity": "job:271026916602",
+      "number": 43,
+      "keyskills": "matched"
+    }
+  },
+  "job:201126025174": {
+    "time": "2026-11-23T03:55:08+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-senior-software-engineer-neosalpha-technologies-india-jaipur-3-to-8-years-201126025174",
+      "title": "Senior Software Engineer",
+      "company": "Neosalpha Technologies India",
+      "experience": "3 - 8 years",
+      "location": "Jaipur( Vaishali Nagar )",
+      "card_experience": "3-8 Yrs",
+      "tab": "Search",
+      "card_identity": "job:201126025174",
+      "number": 44,
+      "keyskills": "matched"
+    }
+  },
+  "job:271026916871": {
+    "time": "2026-11-23T03:56:07+05:30",
+    "status": "attempting",
+    "reason": "Applying for job",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-junior-ai-ml-engineer-luxoft-india-llp-hyderabad-1-to-4-years-271026916871",
+      "title": "Junior AI/ML Engineer",
+      "company": "Luxoft",
+      "experience": "1 - 4 years",
+      "location": "Hyderabad",
+      "card_experience": "1-4 Yrs",
+      "tab": "Search",
+      "card_identity": "job:271026916871",
+      "number": 128,
+      "keyskills": "matched"
+    }
+  },
+  "job:211126008720": {
+    "time": "2026-11-23T23:45:49+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-software-engineer-pratiti-technologies-pune-3-to-9-years-211126008720",
+      "title": "Software Engineer",
+      "company": "Pratiti Technologies",
+      "experience": "3 - 9 years",
+      "location": "Pune",
+      "card_experience": "3-9 Yrs",
+      "tab": "Tab 2: Applies (61)",
+      "card_identity": "job:211126008720",
+      "number": 58,
+      "keyskills": "matched"
+    }
+  },
+  "job:100926026438": {
+    "time": "2026-11-23T23:46:48+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-java-full-stack-developer-intellics-global-services-bengaluru-3-to-8-years-100926026438",
+      "title": "Java Full Stack Developer",
+      "company": "Intellics Global Services",
+      "experience": "3 - 8 years",
+      "location": "Bengaluru",
+      "card_experience": "3-8 Yrs",
+      "tab": "Tab 2: Applies (61)",
+      "card_identity": "job:100926026438",
+      "number": 66,
+      "keyskills": "matched"
+    }
+  },
+  "job:231126012004": {
+    "time": "2026-11-23T23:54:16+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-java-developer-apexon-bengaluru-3-to-6-years-231126012004",
+      "title": "Java Developer",
+      "company": "Apexon",
+      "experience": "3 - 6 years",
+      "location": "Bengaluru",
+      "card_experience": "3-6 Yrs",
+      "tab": "Tab 3: Preferences (63)",
+      "card_identity": "job:231126012004",
+      "number": 141,
+      "keyskills": "matched"
+    }
+  },
+  "job:211126017677": {
+    "time": "2026-11-23T23:57:15+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-ai-enabled-applications-santan-intellect-chennai-3-to-6-years-211126017677",
+      "title": "Full Stack Developer (AI-Enabled Applications)",
+      "company": "Santan Intellect",
+      "experience": "3 - 6 years",
+      "location": "Chennai",
+      "card_experience": "3-6 Yrs",
+      "tab": "Tab 4: You might like (68)",
+      "card_identity": "job:211126017677",
+      "number": 166,
+      "keyskills": "matched"
+    }
+  },
+  "job:211126010933": {
+    "time": "2026-11-23T23:57:57+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-sr-full-stack-developer-switch-my-loan-pvt-ltd-cready-mumbai-borivali-3-to-6-years-211126010933",
+      "title": "Sr. Full Stack Developer",
+      "company": "Switch My Loan Pvt.Ltd. (Cready)",
+      "experience": "3 - 6 years",
+      "location": "Mumbai,Borivali",
+      "card_experience": "3-6 Yrs",
+      "tab": "Tab 4: You might like (68)",
+      "card_identity": "job:211126010933",
+      "number": 171,
+      "keyskills": "matched"
+    }
+  },
+  "job:181126028457": {
+    "time": "2026-11-23T23:57:58+05:30",
+    "status": "attempting",
+    "reason": "Applying for job",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-we-re-hiring-senior-developer-telecom-mandatory-immediate-joiner-excelacom-technologies-chennai-3-to-8-years-181126028457",
+      "title": "We're Hiring | Senior Developer (Telecom - Mandatory) Immediate Joiner",
+      "company": "Excelacom Technologies",
+      "experience": "3 - 8 years",
+      "location": "Chennai( Siruseri Sipcot IT Park )",
+      "card_experience": "3-8 Yrs",
+      "tab": "Tab 4: You might like (68)",
+      "card_identity": "job:181126028457",
+      "number": 172,
+      "keyskills": "matched"
+    }
+  },
+  "job:231126005256": {
+    "time": "2026-11-27T01:28:22+05:30",
+    "status": "applied",
+    "reason": "Successfully applied",
+    "job": {
+      "url": "https://www.naukri.com/job-listings-opentext-is-hirning-software-developers-bangalore-opentext-bengaluru-3-to-8-years-231126005256",
+      "title": "OpenText is hirning Software Developers - Bangalore",
+      "company": "Opentext",
+      "experience": "3 - 8 years",
+      "location": "Bengaluru",
+      "card_experience": "3-8 Yrs",
+      "tab": "Tab 1: Handpicked for you (54)",
+      "card_identity": "job:231126005256",
+      "number": 7,
+      "keyskills": "matched"
+    }
+  }
+}
